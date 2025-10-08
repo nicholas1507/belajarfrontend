@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+    h1{
+        color: skyblue;
+    }
+</style>
+</head>
+<body>
+    <h1 id="judul">Selamat Datang</h1>
+    <button id="ubah">ubah judul</button>
+    <p style="color: aqua;">Ini adalah Paragraf 1</p>
+    <img src="jjjjj.jpg" alt="alay" width="200px" height="200px">
+    <ul>
+        <li>list 1</li>
+        <li>list 2</li>
+        <li>list 3</li>
+    </ul>
+    <ul id="todo-list">
+        <li>belajar JS</li>
+        <li>belajar Phyton</li>
+    </ul>
+    <button id="tambah">tambah</button>
+<script>
+    console.log("Hello World");
+    const list = document.querySelector('ul');
+
+    const firstItem = list.firstElementChild;
+    firstItem.textContent = "item baru";
+    firstItem.style.color = "purple";
+
+    const judul = document.getElementById('judul');
+    const btnUbah = document.getElementById('ubah');
+
+    btnUbah.addEventListener('click',function(){
+        judul.textContent = 'Selamat datang yahh';
+        judul.style.color = 'orange';
+        judul.style.fontSize = '50px';
+    });
+    const list2 = document.getElementById('todo-list');
+    const btnTambah = document.getElementById('tambah');
+
+    btnTambah.addEventListener('click',function(){
+        const lii = document.createElement('li');
+        lii.textContent = 'Tugas baru';
+        list2.appendChild(lii);
+    })
+</script>
+</body>
+</html>
